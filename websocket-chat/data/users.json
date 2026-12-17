@@ -1,0 +1,56 @@
+[
+  {
+    "id": "admin-1796301837485",
+    "login": "admin",
+    "name": "Администратор",
+    "role": "admin",
+    "banned": false,
+    "salt": "a34fb40e94ef80778906c559de914f7d",
+    "passwordHash": "39ab599492e0781dc15b3a40cb58ddf1210bbb975ead07d0a5b66d592ad97cd49fcfa97f1bd3291ab676d05f31c3bacc2be5f6d167378085245f0d3436b02762",
+    "createdAt": "2026-12-03T12:43:57.485Z"
+  },
+  {
+    "id": "user-1796302342807-78o0iq",
+    "login": "guest_2026",
+    "name": "чурка",
+    "avatar": "/assets/uploads/1796731420817-565f65b50f00.jpg",
+    "role": "user",
+    "banned": false,
+    "salt": "8d56b53f4beb72c3d34a8f0157b0a0e9",
+    "passwordHash": "f7b38c8683664febb1703626e3484049aadc006b4e3397ab22e6269c2869c797b86d978a8d04c6a185610a1403b7b4668d3621e95e3ecac3299430c5d8389fa0",
+    "createdAt": "2026-12-03T12:52:22.807Z"
+  },
+  {
+    "id": "user-1796808471526-tls59j",
+    "login": "guest_2025",
+    "name": "пантера",
+    "avatar": "",
+    "role": "user",
+    "banned": false,
+    "salt": "c51f90351245ea6ab140fc8061780dc5",
+    "passwordHash": "25e50a2830f1a089aaebf2547581d6a1ab9e5a2e0f982b1d9f431b9821f6a24c31043d8e7b3e2efb061fea628c229a71fe8571601bc9385fb73414dd38d2d9d6",
+    "createdAt": "2026-12-09T09:27:51.526Z"
+  },
+  {
+    "id": "user-1796809381067-oybu6k",
+    "login": "xbr67",
+    "name": "геyyy",
+    "avatar": "",
+    "role": "user",
+    "banned": false,
+    "salt": "304ce74d510b3b11c18c7ffbf4817d24",
+    "passwordHash": "195c6e5da7e7c5f8cf400b143142ec0c381508554e08a16e5f0cebff0375cb265d34d56811d34eccad174139b6039ca8e24814c9297476ee9d6c5fd07ac05d72",
+    "createdAt": "2026-12-09T09:43:01.067Z"
+  },
+  {
+    "id": "user-1796809402948-qve7ee",
+    "login": "panterea",
+    "name": "677676",
+    "avatar": "",
+    "role": "user",
+    "banned": false,
+    "salt": "545c9967226c02604786fcebe6feb6cd",
+    "passwordHash": "138ee9af18c05bce8a1bc0f5d41a2d13a8d4148ea4bbb46d08f9225c09202bfcc645744a3569886b7bc4391c6cb102371da0c715721490ce139f13faa241ad70",
+    "createdAt": "2026-12-09T09:43:22.948Z"
+  }
+]

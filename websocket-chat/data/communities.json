@@ -1,0 +1,81 @@
+[
+  {
+    "id": "community-1796731594291-a2a31cb9",
+    "name": "Zoofilms",
+    "description": "Обсуждаем про фильмы",
+    "owner": {
+      "id": "user-1796302342807-78o0iq",
+      "name": "Koltykbek"
+    },
+    "members": [
+      "user-1796302342807-78o0iq",
+      "user-1796808471526-tls59j"
+    ],
+    "posts": [
+      {
+        "id": "post-1796808526356-4f14c23a",
+        "authorId": "user-1796808471526-tls59j",
+        "author": "пантера",
+        "text": "67",
+        "createdAt": "2026-12-09T09:28:46.356Z"
+      },
+      {
+        "id": "post-1796808509333-ba718450",
+        "authorId": "user-1796808471526-tls59j",
+        "author": "пантера",
+        "text": "пантера",
+        "createdAt": "2026-12-09T09:28:29.333Z"
+      },
+      {
+        "id": "post-1796808200128-d69e5dc2",
+        "authorId": "user-1796302342807-78o0iq",
+        "author": "чурка",
+        "text": "вы все кочи",
+        "createdAt": "2026-12-09T09:23:20.128Z"
+      },
+      {
+        "id": "post-1796736375984-aebe1716",
+        "authorId": "user-1796302342807-78o0iq",
+        "author": "чурка",
+        "text": "вававав",
+        "createdAt": "2026-12-08T13:26:15.984Z"
+      },
+      {
+        "id": "post-1796736372040-b4a623c2",
+        "authorId": "user-1796302342807-78o0iq",
+        "author": "чурка",
+        "text": "авававав",
+        "createdAt": "2026-12-08T13:26:12.040Z"
+      },
+      {
+        "id": "post-1796736355305-f7385a8d",
+        "authorId": "user-1796302342807-78o0iq",
+        "author": "Koltykbek",
+        "text": "dfdfdfdfdf",
+        "createdAt": "2026-12-08T13:25:55.305Z"
+      },
+      {
+        "id": "post-1796736350484-140b1b8f",
+        "authorId": "user-1796302342807-78o0iq",
+        "author": "Koltykbek",
+        "text": "fdfdfdfd",
+        "createdAt": "2026-12-08T13:25:50.484Z"
+      },
+      {
+        "id": "post-1796735340882-68ac655e",
+        "authorId": "user-1796302342807-78o0iq",
+        "author": "Koltykbek",
+        "text": "fukshufishiofs",
+        "createdAt": "2026-12-08T13:09:00.882Z"
+      },
+      {
+        "id": "post-1796731624909-6ab70b7a",
+        "authorId": "user-1796302342807-78o0iq",
+        "author": "Koltykbek",
+        "text": "Планета обезьян",
+        "createdAt": "2026-12-08T12:07:04.909Z"
+      }
+    ],
+    "createdAt": "2026-12-08T12:06:34.291Z"
+  }
+]

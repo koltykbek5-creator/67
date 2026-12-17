@@ -1,0 +1,4 @@
+project_id = "websocket-chat"
+
+[functions.api]
+verify_jwt = false
